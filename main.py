@@ -1,3 +1,13 @@
+import sys
+import os
+# Добавляем папку с библиотеками в пути поиска Python
+sys.path.append(os.path.abspath(".aiogram_env"))
+
+# Теперь импорты
+from aiogram import Bot, Dispatcher, types
+from vk_api import VkApi
+
+
 import asyncio
 from aiogram import Bot, Dispatcher, types
 from vk_api import VkApi
