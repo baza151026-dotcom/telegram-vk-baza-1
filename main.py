@@ -1,16 +1,7 @@
-import sys
 import os
-# Добавляем папку с библиотеками в пути поиска Python
-sys.path.append(os.path.abspath(".aiogram_env"))
-
-# Теперь импорты
 from aiogram import Bot, Dispatcher, types
 from vk_api import VkApi
-
-
-import asyncio
-from aiogram import Bot, Dispatcher, types
-from vk_api import VkApi
+# ... остальной код
 
 # --- НАСТРОЙКИ ---
 TG_TOKEN = "8726160603:AAGAJho8cTtpBsPaRBiSz3ugdSPL1Rkw1Lc" #токен тг бота
